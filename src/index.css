@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+
+#right::-webkit-scrollbar{
+    display: none;
+}
+
+.inputBox{
+    width: 70%;
+    font-size: 20px;
+    margin-top: 20px;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 5px;
+}
